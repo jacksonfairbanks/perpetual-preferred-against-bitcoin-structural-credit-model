@@ -6,7 +6,7 @@ Read the paper at True North: <https://tnorth.com/research/perpetual-preferred-e
 
 Repository: <https://github.com/jacksonfairbanks/perpetual-preferred-against-bitcoin-structural-credit-model>
 
-License: MIT for the code in this repository (see `LICENSE`). The paper files (the PDF, the Markdown and the figures) and the abstract quoted below are all rights reserved and are not covered by the MIT license.
+License: MIT for the code in this repository (see `LICENSE`). The paper files (the PDF, the Markdown and the figures), the plain-English explainer and the abstract quoted below are all rights reserved and are not covered by the MIT license.
 
 ## Paper
 
@@ -15,6 +15,7 @@ License: MIT for the code in this repository (see `LICENSE`). The paper files (t
 - True North, the home of the paper: <https://tnorth.com/research/perpetual-preferred-equity-against-bitcoin-structural-credit-model/>
 - In this repository, PDF: [perpetual-preferred-equity-against-bitcoin-structural-credit-model.pdf](perpetual-preferred-equity-against-bitcoin-structural-credit-model.pdf)
 - In this repository, Markdown: [perpetual-preferred-equity-against-bitcoin-structural-credit-model.md](perpetual-preferred-equity-against-bitcoin-structural-credit-model.md)
+- In this repository, plain-English explainer: [the-digital-credit-model-explained-simply.md](the-digital-credit-model-explained-simply.md)
 
 **Abstract.** This paper develops a closed-form structural credit model for perpetual preferred equity issued against a Bitcoin reserve. The instrument is perpetual equity. It has no maturity and is not debt. Its only payment is the preferred dividend. No redemption of the notional is scheduled, and no coverage level requires it. Solvency therefore turns on coverage of the dividend payments, not redemption of the notional. The model inherits the Black and Cox (1976) perpetual-claim closed form. Two reinterpretations adapt it to the instrument. First, both structural inputs are read off the market: the reserve value observed directly, and its volatility estimable from market data. Second, breach occurs at first passage of the reserve to an exogenous coverage barrier rather than an endogenous default boundary. The model produces two outputs. The first is a closed-form price equation for the instrument across the coverage domain: the present value of the dividend payments until the reserve first reaches the barrier. Recovery is zero because the contract provides for none. The second is the Distance-to-Coverage-Breach (DCB): the vol-scaled log-distance of the current reserve from the barrier, a single scalar invariant to the discount rate and the recovery assumption. The model extends to a multi-tranche preferred stack, where seniority is priced through ordered survival rather than recovery. The coverage barrier modeled in this paper sits by convention at one year of forward coverage, well above the level at which the reserve is exhausted. Neither output estimates where distress begins. They serve as a structural reference for market pricing, coverage monitoring, and future calibration.
 
@@ -31,6 +32,7 @@ This repository holds the paper's Appendix D as runnable files, and the paper it
 | `verify_tables.py` | Recomputes all 231 numeric cells of Tables 1 through 5 and Table C.1. |
 | `perpetual-preferred-equity-against-bitcoin-structural-credit-model.pdf` | The paper as published, Version 1.0, 35 pages. |
 | `perpetual-preferred-equity-against-bitcoin-structural-credit-model.md` | The paper's full text in Markdown, from the author's source file. Equation markup is adapted so GitHub displays it, and each equation number follows its equation. |
+| `the-digital-credit-model-explained-simply.md` | "The Digital Credit Model, Explained Simply": a plain-English explainer of the paper, by the author. If it ever differs from the paper, the paper governs. |
 | `figures/` | The paper's four figures as SVG files. The Markdown file displays them. |
 | `CITATION.cff` | Citation metadata, with the paper as the preferred citation. |
 | `LICENSE` | MIT, code only. |
