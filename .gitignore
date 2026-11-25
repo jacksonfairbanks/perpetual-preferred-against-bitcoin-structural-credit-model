@@ -9,3 +9,6 @@ Thumbs.db
 *~
 .vscode/
 .idea/
+
+# Lean build output
+lean/.lake/

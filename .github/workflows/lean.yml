@@ -1,0 +1,26 @@
+name: Lean
+
+on:
+  push:
+    branches: [main]
+    paths: ["lean/**", ".github/workflows/lean.yml"]
+  pull_request:
+    paths: ["lean/**", ".github/workflows/lean.yml"]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: No placeholder proofs or added axioms
+        run: |
+          if grep -R -n -E '\b(sorry|admit|native_decide)\b|^\s*axiom\b' lean \
+               --include='*.lean' --exclude-dir=.lake; then
+            echo "Placeholder or axiom found in the Lean sources."
+            exit 1
+          fi
+      - uses: leanprover/lean-action@v1
+        with:
+          lake-package-directory: lean
+          build-args: "--wfail"

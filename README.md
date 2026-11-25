@@ -30,6 +30,7 @@ This repository holds the paper's Appendix D as runnable files, and the paper it
 | `dcb_model.py` | The listing printed in Appendix D.4, character for character. Three functions: `price`, `dcb`, `breach_prob`. Pure Python standard library, deterministic, no input or output. |
 | `test_vectors.py` | The four test vectors of Appendix D.5. |
 | `verify_tables.py` | Recomputes all 231 numeric cells of Tables 1 through 5 and Table C.1. |
+| `lean/` | The paper's closed-form mathematics stated in Lean 4, with machine-checked proofs. See `lean/README.md`. |
 | `perpetual-preferred-equity-against-bitcoin-structural-credit-model.pdf` | The paper as published, Version 1.0, 35 pages. |
 | `perpetual-preferred-equity-against-bitcoin-structural-credit-model.md` | The paper's full text in Markdown, from the author's source file. Equation markup is adapted so GitHub displays it, and each equation number follows its equation. |
 | `the-digital-credit-model-explained-simply.md` | "The Digital Credit Model, Explained Simply": a plain-English explainer of the paper, by the author. If it ever differs from the paper, the paper governs. |
@@ -134,6 +135,16 @@ Table C.1   30/30  cells match
 Any disagreement is printed as a `DISCREPANCY` line and the script exits with code 1. Neither side is silently corrected.
 
 SHA-256 of `dcb_model.py`: `651b16d65d0514bef0145605ddf5bdd2f007109c583c753920272dd14993e66a`
+
+## Machine-checked statements
+
+[![Lean](https://github.com/jacksonfairbanks/perpetual-preferred-against-bitcoin-structural-credit-model/actions/workflows/lean.yml/badge.svg)](https://github.com/jacksonfairbanks/perpetual-preferred-against-bitcoin-structural-credit-model/actions/workflows/lean.yml)
+
+`lean/` states the paper's closed-form mathematics in Lean 4 and proves it against Mathlib: both boundary conditions and the ODE of Appendix B, every non-zero sign in Table 6, the barrier-convention mapping of Section 4.5, and Propositions 1 to 3 of Section 5. The Lean kernel checks every proof in CI.
+
+It does not derive the closed form from the stochastic model, and it does not check the model's assumptions. `lean/README.md` lists every statement and its conditions.
+
+The Lean check is separate from the Python. The Python files still need nothing beyond the standard library.
 
 ## What the outputs are not
 

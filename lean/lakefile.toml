@@ -1,0 +1,19 @@
+name = "structural-credit-model"
+version = "0.1.0"
+defaultTargets = ["StructuralCreditModel"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "StructuralCreditModel"
+# Mathlib is written for Lean's module system. These files are plain Lean files that import
+# it, which Lake reports as a warning unless the importer opts out here. The setting concerns
+# import visibility only. It does not change how any proof is checked.
+allowNonModules = true
