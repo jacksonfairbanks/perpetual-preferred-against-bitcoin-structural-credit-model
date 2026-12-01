@@ -2,9 +2,9 @@
 
 A structural credit model for perpetual preferred equity against Bitcoin
 
-> A plain-English explainer of the paper **"Perpetual Preferred Equity Against Bitcoin: A Closed-Form Structural Credit Model"** (Jackson Fairbanks, 2026).
+> A plain-English explainer of the paper **"Perpetual Preferred Equity Against Bitcoin: A Closed-Form Structural Credit Model"** (Jackson Fairbanks, 2026). It is also published at True North: <https://tnorth.com/digital-credit/the-digital-credit-model-explained-simply/>
 >
-> Full paper in this repository: [PDF](perpetual-preferred-equity-against-bitcoin-structural-credit-model.pdf), [Markdown](perpetual-preferred-equity-against-bitcoin-structural-credit-model.md). At True North, the home of the paper: <https://tnorth.com/research/perpetual-preferred-equity-against-bitcoin-structural-credit-model/>
+> Full paper in this repository: [PDF](perpetual-preferred-equity-against-bitcoin-structural-credit-model.pdf), [Markdown](perpetual-preferred-equity-against-bitcoin-structural-credit-model.md). At True North, the home of the paper: <https://tnorth.com/research/perpetual-preferred-equity-against-bitcoin-structural-credit-model/>. On SSRN: <https://doi.org/10.2139/ssrn.7730198>
 >
 > If this explainer and the paper ever differ, the paper governs.
 
@@ -28,7 +28,7 @@ A year after they first published the Black-Scholes formula, Robert Merton took 
 
 Investing in debt structurally matches the form of going short a put. You give the company the right to sell you the assets at face value. If all goes well you collect your coupons and get your money. If it doesn’t, you gave the company the right to put you the assets that are left, below face value.
 
-So this took the options formula and turned it into the present value of a coupon stream on my principal which, based on the chance of the assets being less than face value at maturity, has the risk of default, where I may only recover a fraction.
+So this took the options formula and turned it into the present value of a coupon stream on the principal which, based on the chance of the assets being less than face value at maturity, has the risk of default, where I may only recover a fraction.
 
 The issue here is that in the mathematical form of the original Black-Scholes formula, the options can only be exercised, or the “default event” can only happen, at maturity.
 

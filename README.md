@@ -1,8 +1,12 @@
 # Perpetual Preferred Against Bitcoin Structural Credit Model
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24381649.svg)](https://doi.org/10.5281/zenodo.24381649)
+
 Reference implementation and test vectors for the paper **"Perpetual Preferred Equity Against Bitcoin: A Closed-Form Structural Credit Model"** (Jackson Fairbanks, 2026).
 
 Read the paper at True North: <https://tnorth.com/research/perpetual-preferred-equity-against-bitcoin-structural-credit-model/>
+
+Also on SSRN: <https://ssrn.com/abstract=7730198>
 
 Repository: <https://github.com/jacksonfairbanks/perpetual-preferred-against-bitcoin-structural-credit-model>
 
@@ -13,6 +17,7 @@ License: MIT for the code in this repository (see `LICENSE`). The paper files (t
 **Perpetual Preferred Equity Against Bitcoin: A Closed-Form Structural Credit Model.** Jackson Fairbanks, Strive, Inc. True North Research Report No. TNR-2026-05, Version 1.0. Written August 2026. Posted November 17, 2026.
 
 - True North, the home of the paper: <https://tnorth.com/research/perpetual-preferred-equity-against-bitcoin-structural-credit-model/>
+- SSRN: <https://ssrn.com/abstract=7730198> (DOI: 10.2139/ssrn.7730198)
 - In this repository, PDF: [perpetual-preferred-equity-against-bitcoin-structural-credit-model.pdf](perpetual-preferred-equity-against-bitcoin-structural-credit-model.pdf)
 - In this repository, Markdown: [perpetual-preferred-equity-against-bitcoin-structural-credit-model.md](perpetual-preferred-equity-against-bitcoin-structural-credit-model.md)
 - In this repository, plain-English explainer: [the-digital-credit-model-explained-simply.md](the-digital-credit-model-explained-simply.md)
@@ -158,7 +163,7 @@ The Lean check is separate from the Python. The Python files still need nothing 
 If you use this code or the model, cite the paper:
 
 ```
-Jackson Fairbanks, 2026. Perpetual Preferred Equity Against Bitcoin: A Closed-Form Structural Credit Model. True North Research Report No. TNR-2026-05. https://tnorth.com/research/perpetual-preferred-equity-against-bitcoin-structural-credit-model/
+Jackson Fairbanks, 2026. Perpetual Preferred Equity Against Bitcoin: A Closed-Form Structural Credit Model. True North Research Report No. TNR-2026-05. https://tnorth.com/research/perpetual-preferred-equity-against-bitcoin-structural-credit-model/ Also available at SSRN: https://ssrn.com/abstract=7730198
 ```
 
 ```bibtex
@@ -169,6 +174,7 @@ Jackson Fairbanks, 2026. Perpetual Preferred Equity Against Bitcoin: A Closed-Fo
   type        = {True North Research Report},
   number      = {TNR-2026-05},
   year        = {2026},
+  doi         = {10.2139/ssrn.7730198},
   url         = {https://tnorth.com/research/perpetual-preferred-equity-against-bitcoin-structural-credit-model/}
 }
 ```
