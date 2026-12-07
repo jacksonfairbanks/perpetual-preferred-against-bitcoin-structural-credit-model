@@ -4,7 +4,7 @@ A structural credit model for perpetual preferred equity against Bitcoin
 
 > A plain-English explainer of the paper **"Perpetual Preferred Equity Against Bitcoin: A Closed-Form Structural Credit Model"** (Jackson Fairbanks, 2026). It is also published at True North: <https://tnorth.com/digital-credit/the-digital-credit-model-explained-simply/>
 >
-> Full paper in this repository: [PDF](perpetual-preferred-equity-against-bitcoin-structural-credit-model.pdf), [Markdown](perpetual-preferred-equity-against-bitcoin-structural-credit-model.md). At True North, the home of the paper: <https://tnorth.com/research/perpetual-preferred-equity-against-bitcoin-structural-credit-model/>. On SSRN: <https://doi.org/10.2139/ssrn.7730198>
+> Full paper in this repository: [PDF](perpetual-preferred-equity-against-bitcoin-structural-credit-model.pdf), [Markdown](perpetual-preferred-equity-against-bitcoin-structural-credit-model.md). At True North, the home of the paper: <https://tnorth.com/research/perpetual-preferred-equity-against-bitcoin-structural-credit-model/>. On SSRN: <https://doi.org/10.2139/ssrn.7730198>. On arXiv: <https://arxiv.org/abs/2612.07739>
 >
 > If this explainer and the paper ever differ, the paper governs.
 

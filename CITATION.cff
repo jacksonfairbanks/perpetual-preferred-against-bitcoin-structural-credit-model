@@ -10,7 +10,7 @@ authors:
 repository-code: "https://github.com/jacksonfairbanks/perpetual-preferred-against-bitcoin-structural-credit-model"
 url: "https://tnorth.com/research/perpetual-preferred-equity-against-bitcoin-structural-credit-model/"
 license: MIT
-version: 1.1.0
+version: 1.1.1
 identifiers:
   - type: doi
     value: 10.5281/zenodo.24381649
@@ -41,3 +41,8 @@ preferred-citation:
   year: 2026
   doi: "10.2139/ssrn.7730198"
   url: "https://tnorth.com/research/perpetual-preferred-equity-against-bitcoin-structural-credit-model/"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.07739"
+    - type: url
+      value: "https://arxiv.org/abs/2612.07739"
